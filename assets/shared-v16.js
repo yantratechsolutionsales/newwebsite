@@ -65,6 +65,7 @@ function openRFQModal(preselectCategory) {
   
   const modalBox = modal.querySelector('.modal-dialog-box') || modal.querySelector('div');
   if (modalBox) {
+    modalBox.scrollTop = 0;
     modalBox.style.opacity = '0';
     modalBox.style.transform = 'scale(0.96) translateY(-10px)';
     requestAnimationFrame(() => {

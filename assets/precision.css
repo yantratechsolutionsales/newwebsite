@@ -69,3 +69,18 @@ article[id^="category-"]{scroll-margin-top:120px}
 body .yt-hero+section strong{margin:0}
 body .yt-hero+section strong+span{margin-top:0}
 body.modal-open{overflow:hidden}
+
+/* Keep fixed dialogs relative to the viewport when a page has scrolled. */
+html body{animation:none!important;opacity:1!important;transform:none!important}
+body #rfq-modal{padding:16px!important;height:100vh;height:100dvh;overscroll-behavior:contain}
+body #rfq-modal .modal-dialog-box{margin:auto!important;max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain}
+body #rfq-modal .section-title{font-size:clamp(24px,5vw,30px)!important}
+body #basket-modal.hidden{display:none!important}
+body #basket-modal button.absolute{position:absolute!important}
+@media(max-width:540px){
+body>div:first-of-type:has(a[href^="tel:"]){padding:6px 0}
+body>div:first-of-type:has(a[href^="tel:"])>div>div:first-child:not(:has(a)){display:none}
+body header.sticky>div:first-child{height:auto!important;min-height:68px;padding-top:8px;padding-bottom:8px}
+body #rfq-modal{padding:8px!important}
+body #rfq-modal .modal-dialog-box{max-height:calc(100dvh - 16px)}
+}
