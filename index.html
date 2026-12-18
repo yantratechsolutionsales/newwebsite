@@ -387,9 +387,10 @@ a[href="/contact"].bg-white\/10:active {
     <a href="/" class="flex items-center gap-3 group py-2" aria-label="Yantratech Solutions Home">
       <img src="assets/yantratech-logo.webp" alt="Yantratech Solutions" class="h-16 sm:h-20 w-auto object-contain site-logo logo-animate drop-shadow-sm" loading="lazy" decoding="async">
     </a>
-    <nav class="hidden lg:flex items-center gap-8 font-outfit font-semibold text-base text-primaryDark">
+    <nav class="hidden lg:flex items-center gap-4 xl:gap-7 font-outfit font-semibold text-base text-primaryDark">
       <a href="/"          data-page="/"         class="hover:text-secondaryGold transition py-2">Home</a>
       <a href="/products"   data-page="/products"  class="hover:text-secondaryGold transition py-2">Products</a>
+      <a href="/services"   data-page="/services"  class="hover:text-secondaryGold transition py-2">Services</a>
       <a href="/brands"     data-page="/brands"    class="hover:text-secondaryGold transition py-2">Brands</a>
       <a href="/industries" data-page="/industries" class="hover:text-secondaryGold transition py-2">Industries</a>
       <a href="/why-us"     data-page="/why-us"    class="hover:text-secondaryGold transition py-2">Why Us</a>
@@ -406,6 +407,7 @@ a[href="/contact"].bg-white\/10:active {
   <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 font-outfit font-semibold text-primaryDark">
     <a href="/"      onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Home</a>
     <a href="/products"   onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Products</a>
+    <a href="/services"   onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Services</a>
     <a href="/brands"     onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Brands</a>
     <a href="/industries" onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Industries</a>
     <a href="/why-us"     onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Why Us</a>
@@ -630,6 +632,7 @@ a[href="/contact"].bg-white\/10:active {
         <ul class="space-y-2 text-xs sm:text-sm">
           <li><a href="/"      class="hover:text-secondaryGold transition">Home</a></li>
           <li><a href="/products"   class="hover:text-secondaryGold transition">Products</a></li>
+          <li><a href="/services"   class="hover:text-secondaryGold transition">Services</a></li>
           <li><a href="/brands"     class="hover:text-secondaryGold transition">Brands</a></li>
           <li><a href="/industries" class="hover:text-secondaryGold transition">Industries</a></li>
           <li><a href="/why-us"     class="hover:text-secondaryGold transition">Why Us</a></li>
@@ -698,7 +701,7 @@ a[href="/contact"].bg-white\/10:active {
         </div>
       </div>
       <div>
-        <label class="form-label" for="rfq-category">Product Category of Interest</label>
+        <label class="form-label" for="rfq-category">Product or service</label>
         <select id="rfq-category" name="category" class="form-input">
           <option value="">— Select a Category —</option>
           <option>Testing &amp; Measuring Instruments</option>
@@ -709,6 +712,8 @@ a[href="/contact"].bg-white\/10:active {
           <option>Panel Meters</option>
           <option>Switchgears &amp; Panel Accessories</option>
           <option>Industrial Tools</option>
+          <option>3D printing and prototyping</option>
+          <option>Industrial automation supply</option>
           <option>General Enquiry</option>
         </select>
       </div>
