@@ -212,7 +212,7 @@ a:hover .btn-arrow-icon,
 }
 
 .btn-dark-pill,
-a[href="contact.html"].bg-white\/10 {
+a[href="/contact"].bg-white\/10 {
   background: rgba(255, 255, 255, 0.12) !important;
   border: 1.5px solid rgba(255, 255, 255, 0.25) !important;
   color: #ffffff !important;
@@ -221,17 +221,36 @@ a[href="contact.html"].bg-white\/10 {
   box-shadow: 0 6px 18px -4px rgba(0, 0, 0, 0.4) !important;
 }
 .btn-dark-pill:hover,
-a[href="contact.html"].bg-white\/10:hover {
+a[href="/contact"].bg-white\/10:hover {
   background: rgba(255, 255, 255, 0.22) !important;
   border-color: rgba(255, 255, 255, 0.45) !important;
   box-shadow: 0 14px 28px -4px rgba(0, 0, 0, 0.6) !important;
 }
 .btn-dark-pill:active,
-a[href="contact.html"].bg-white\/10:active {
+a[href="/contact"].bg-white\/10:active {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4) !important;
 }
 </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.yantratechsolutions.co.in/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://www.yantratechsolutions.co.in/products"}]}</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.yantratechsolutions.co.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://www.yantratechsolutions.co.in/products"
+    }
+  ]
+}
+</script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -306,33 +325,34 @@ a[href="contact.html"].bg-white\/10:active {
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can Yantratech assist with technical instrument selection?",
+          "name": "How do I choose the right instrument?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, our technical team evaluates voltage, current, accuracy requirements, and environmental conditions to recommend the right instrument for your industrial application."
+            "text": "Tell us what you need to measure, the operating range, required accuracy and installation conditions. Include a model number if you are replacing an existing instrument."
           }
         },
         {
           "@type": "Question",
-          "name": "Are volume discounts available for project and contractor orders?",
+          "name": "How do I request bulk pricing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, we offer competitive tiered pricing and special project discounting for panel builders, OEMs, electrical contractors, and corporate annual rate contracts."
+            "text": "List each model, quantity and delivery location. For a project order, include your required delivery dates so our team can check pricing and availability."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the warranty on products ordered through Yantratech?",
+          "name": "What should I confirm before ordering?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "All instruments carry original manufacturer warranties ranging from 1 year to 3 years depending on the brand and model series."
+            "text": "Check the model and accessories, warranty coverage, calibration documentation, taxes, freight and dispatch estimate in the quotation."
           }
         }
       ]
     }
   ]
 }
-  </script>
+</script>
+  <link rel="stylesheet" href="/assets/precision.css">
 </head>
 <body class="antialiased">
 
@@ -354,16 +374,16 @@ a[href="contact.html"].bg-white\/10:active {
 <!-- HEADER -->
 <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
   <div class="max-w-7xl mx-auto px-4 h-24 sm:h-28 flex items-center justify-between gap-4">
-    <a href="index.html" class="flex items-center gap-3 group py-2">
+    <a href="/" class="flex items-center gap-3 group py-2">
       <img src="assets/yantratech-logo.webp" alt="Yantratech Solutions" class="h-16 sm:h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-105" loading="lazy" decoding="async">
     </a>
     <nav class="hidden lg:flex items-center gap-8 font-outfit font-semibold text-base text-primaryDark">
-      <a href="index.html"          data-page="/"         class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Home</a>
-      <a href="products.html"   data-page="/products"  class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Products</a>
-      <a href="brands.html"     data-page="/brands"    class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Brands</a>
-      <a href="industries.html" data-page="/industries"class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Industries</a>
-      <a href="why-us.html"     data-page="/why-us"    class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Why Us</a>
-      <a href="contact.html"    data-page="/contact"   class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Contact</a>
+      <a href="/"          data-page="/"         class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Home</a>
+      <a href="/products"   data-page="/products"  class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Products</a>
+      <a href="/brands"     data-page="/brands"    class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Brands</a>
+      <a href="/industries" data-page="/industries" class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Industries</a>
+      <a href="/why-us"     data-page="/why-us"    class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Why Us</a>
+      <a href="/contact"    data-page="/contact"   class="hover:text-secondaryGold transition py-2 relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-secondaryGold hover:after:w-full after:transition-all">Contact</a>
     </nav>
     <div class="flex items-center gap-3">
       <button onclick="openRFQModal()" class="btn-primary-gold btn-md"><span>Request Quote</span><span class="btn-arrow-icon">→</span></button>
@@ -371,12 +391,12 @@ a[href="contact.html"].bg-white\/10:active {
     </div>
   </div>
   <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-3 font-outfit font-semibold text-primaryDark">
-    <a href="index.html"      onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Home</a>
-    <a href="products.html"   onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Products</a>
-    <a href="why-us.html"     onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Why Us</a>
-    <a href="brands.html"     onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Brands</a>
-    <a href="industries.html" onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Industries</a>
-    <a href="contact.html"    onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Contact</a>
+    <a href="/"      onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Home</a>
+    <a href="/products"   onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Products</a>
+    <a href="/why-us"     onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Why Us</a>
+    <a href="/brands"     onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Brands</a>
+    <a href="/industries" onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Industries</a>
+    <a href="/contact"    onclick="toggleMobileMenu()" class="block py-2 hover:text-secondaryGold">Contact</a>
     <button onclick="toggleMobileMenu(); openRFQModal();" class="btn-primary-gold w-full mt-2"><span>Request Quote Now</span><span class="btn-arrow-icon">→</span></button>
   </div>
 </header>
@@ -384,7 +404,7 @@ a[href="contact.html"].bg-white\/10:active {
 <main>
   <!-- PAGE HERO -->
   <div class="page-hero" style="min-height:300px;">
-    <img src="assets/testing-measuring.webp" alt="Products" class="page-hero-img" loading="lazy" decoding="async">
+    <img src="assets/industrial-test-instruments.jpg" alt="" class="page-hero-img" fetchpriority="high" decoding="async">
     <div class="page-hero-overlay"></div>
     <div class="page-hero-content w-full">
       <p class="breadcrumb">Home → Products</p>
@@ -405,7 +425,7 @@ a[href="contact.html"].bg-white\/10:active {
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
 
         <!-- Card 1 -->
-        <article data-product-id="1" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
+        <article data-product-id="1" id="category-testing" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
           <div class="relative overflow-hidden aspect-[1.28/1]">
             <img src="assets/testing-measuring.webp" alt="Testing & Measuring Instruments" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async">
           </div>
@@ -426,7 +446,7 @@ a[href="contact.html"].bg-white\/10:active {
         </article>
 
         <!-- Card 2 -->
-        <article data-product-id="2" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
+        <article data-product-id="2" id="category-safety" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
           <div class="relative overflow-hidden aspect-[1.28/1]">
             <img src="assets/safety-accessories.webp" alt="Safety Accessories" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async">
           </div>
@@ -447,7 +467,7 @@ a[href="contact.html"].bg-white\/10:active {
         </article>
 
         <!-- Card 3 -->
-        <article data-product-id="3" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
+        <article data-product-id="3" id="category-calibration" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
           <div class="relative overflow-hidden aspect-[1.28/1]">
             <img src="assets/calibration.webp" alt="Calibration Instruments" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async">
           </div>
@@ -468,7 +488,7 @@ a[href="contact.html"].bg-white\/10:active {
         </article>
 
         <!-- Card 4 -->
-        <article data-product-id="4" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
+        <article data-product-id="4" id="category-process" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
           <div class="relative overflow-hidden aspect-[1.28/1]">
             <img src="assets/process.webp" alt="Process Instruments" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async">
           </div>
@@ -489,7 +509,7 @@ a[href="contact.html"].bg-white\/10:active {
         </article>
 
         <!-- Card 5 -->
-        <article data-product-id="5" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
+        <article data-product-id="5" id="category-thermal" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
           <div class="relative overflow-hidden aspect-[1.28/1]">
             <img src="assets/thermal-imaging.webp" alt="Thermal Imaging Solutions" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async">
           </div>
@@ -510,9 +530,9 @@ a[href="contact.html"].bg-white\/10:active {
         </article>
 
         <!-- Card 6 -->
-        <article data-product-id="6" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
+        <article data-product-id="6" id="category-panel" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
           <div class="relative overflow-hidden aspect-[1.28/1]">
-            <img src="assets/calibration.webp" alt="Panel Meters" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async">
+            <img src="assets/digital-panel-meters.jpg" width="1536" height="1024" alt="Digital voltage and frequency panel meters" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async">
           </div>
           <div class="p-6 flex flex-col flex-1">
             <span class="text-xs font-outfit font-bold text-secondaryGold uppercase tracking-wider mb-1">Category 06</span>
@@ -531,7 +551,7 @@ a[href="contact.html"].bg-white\/10:active {
         </article>
 
         <!-- Card 7 -->
-        <article data-product-id="7" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
+        <article data-product-id="7" id="category-switchgear" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
           <div class="relative overflow-hidden aspect-[1.28/1]">
             <img src="assets/switchgears.webp" alt="Industrial switchgears, panel meters and electrical accessories" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async">
           </div>
@@ -552,7 +572,7 @@ a[href="contact.html"].bg-white\/10:active {
         </article>
 
         <!-- Card 8 -->
-        <article data-product-id="8" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
+        <article data-product-id="8" id="category-tools" class="card-3d-wrap glass-panel-light rounded-2xl overflow-hidden flex flex-col reveal-item" data-tilt data-tilt-max="7">
           <div class="relative overflow-hidden aspect-[1.28/1]">
             <img src="assets/industrial-tools.webp" alt="Professional industrial hand and maintenance tools" class="w-full h-full object-cover object-center transition-transform duration-500 hover:scale-105" loading="lazy" decoding="async">
           </div>
@@ -584,10 +604,15 @@ a[href="contact.html"].bg-white\/10:active {
       <p class="text-slate-300 mt-3 text-base sm:text-lg max-w-2xl mx-auto">We source industrial instruments from 50+ brands. Send us your requirement and we'll find the best solution.</p>
       <div class="mt-8 flex flex-wrap justify-center gap-4">
         <button onclick="openRFQModal()" class="btn-primary-gold btn-lg"><span>Request Custom Quote</span><span class="btn-arrow-icon">→</span></button>
-        <a href="contact.html" class="btn-dark-pill px-8 py-3.5 text-base">Contact Us</a>
+        <a href="/contact" class="btn-dark-pill px-8 py-3.5 text-base">Contact Us</a>
       </div>
     </div>
   </section>
+<section class="yt-faq"><h2>Questions about ordering</h2>
+<details><summary>How do I choose the right instrument?</summary><p>Tell us what you need to measure, the operating range, required accuracy and installation conditions. Include a model number if you are replacing an existing instrument.</p></details>
+<details><summary>How do I request bulk pricing?</summary><p>List each model, quantity and delivery location. For a project order, include your required delivery dates so our team can check pricing and availability.</p></details>
+<details><summary>What should I confirm before ordering?</summary><p>Check the model and accessories, warranty coverage, calibration documentation, taxes, freight and dispatch estimate in the quotation.</p></details>
+</section>
 </main>
 
 <!-- FOOTER -->
@@ -601,22 +626,22 @@ a[href="contact.html"].bg-white\/10:active {
       <div class="lg:col-span-2 space-y-3">
         <h3 class="text-white font-outfit font-bold text-sm uppercase tracking-wider">Quick Links</h3>
         <ul class="space-y-2 text-xs sm:text-sm">
-          <li><a href="index.html"      class="hover:text-secondaryGold transition">Home</a></li>
-          <li><a href="products.html"   class="hover:text-secondaryGold transition">Products</a></li>
-          <li><a href="why-us.html"     class="hover:text-secondaryGold transition">Why Us</a></li>
-          <li><a href="brands.html"     class="hover:text-secondaryGold transition">Brands</a></li>
-          <li><a href="industries.html" class="hover:text-secondaryGold transition">Industries</a></li>
-          <li><a href="contact.html"    class="hover:text-secondaryGold transition">Contact</a></li>
+          <li><a href="/"      class="hover:text-secondaryGold transition">Home</a></li>
+          <li><a href="/products"   class="hover:text-secondaryGold transition">Products</a></li>
+          <li><a href="/why-us"     class="hover:text-secondaryGold transition">Why Us</a></li>
+          <li><a href="/brands"     class="hover:text-secondaryGold transition">Brands</a></li>
+          <li><a href="/industries" class="hover:text-secondaryGold transition">Industries</a></li>
+          <li><a href="/contact"    class="hover:text-secondaryGold transition">Contact</a></li>
         </ul>
       </div>
       <div class="lg:col-span-3 space-y-3">
         <h3 class="text-white font-outfit font-bold text-sm uppercase tracking-wider">Product Range</h3>
         <ul class="space-y-2 text-xs sm:text-sm">
-          <li><a href="products.html" class="hover:text-secondaryGold transition">Testing &amp; Measuring</a></li>
-          <li><a href="products.html" class="hover:text-secondaryGold transition">Calibration</a></li>
-          <li><a href="products.html" class="hover:text-secondaryGold transition">Thermal Imaging</a></li>
-          <li><a href="products.html" class="hover:text-secondaryGold transition">Switchgears</a></li>
-          <li><a href="products.html" class="hover:text-secondaryGold transition">Panel Meters</a></li>
+          <li><a href="/products" class="hover:text-secondaryGold transition">Testing &amp; Measuring</a></li>
+          <li><a href="/products" class="hover:text-secondaryGold transition">Calibration</a></li>
+          <li><a href="/products" class="hover:text-secondaryGold transition">Thermal Imaging</a></li>
+          <li><a href="/products" class="hover:text-secondaryGold transition">Switchgears</a></li>
+          <li><a href="/products" class="hover:text-secondaryGold transition">Panel Meters</a></li>
         </ul>
       </div>
       <div class="lg:col-span-3 space-y-3">
@@ -635,35 +660,36 @@ a[href="contact.html"].bg-white\/10:active {
 
 <a href="https://wa.me/918655813866" target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed right-6 bottom-6 z-50 w-14 h-14 rounded-full bg-green-500 text-white flex items-center justify-center text-2xl shadow-2xl border-4 border-white hover:scale-110 transition-transform pulse-badge">✆</a>
 
-<!-- RFQ MODAL (Synchronized with Send Us a Message Form) -->
-<div id="rfq-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-4 overflow-y-auto">
+<!-- RFQ MODAL (Synchronized with Request a quote Form) -->
+<div id="rfq-modal" role="dialog" aria-modal="true" aria-label="Request a quote" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-4 overflow-y-auto">
   <div class="modal-dialog-box bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-10 shadow-2xl relative border border-slate-200">
     <button onclick="closeRFQModal()" aria-label="Close modal" class="absolute top-5 right-5 text-slate-400 hover:text-primaryDark text-2xl font-bold w-10 h-10 flex items-center justify-center rounded-full hover:bg-slate-100 transition">✕</button>
     <div class="mb-6">
       <span class="section-label">ENQUIRY FORM</span>
       <h2 class="section-title mt-1" style="font-size:1.75rem;">Send Us a Message</h2>
-      <p class="text-greySlate text-sm mt-1">Fill in the form and choose WhatsApp or email to send your enquiry directly.</p>
+      <p class="text-greySlate text-sm mt-1">Share your model, quantity and delivery PIN code. Fields marked * are required.</p>
     </div>
 
     <form id="rfq-form" onsubmit="handleRFQSubmit(event)" class="space-y-4">
+      <p class="yt-note">We use your details to respond to this enquiry. <a href="/privacy-policy">Privacy policy</a></p>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
           <label class="form-label" for="rfq-name">Full Name *</label>
-          <input type="text" id="rfq-name" name="name" required placeholder="e.g. Rahul Sharma" class="form-input">
+          <input type="text" id="rfq-name" autocomplete="name" name="name" required placeholder="e.g. Rahul Sharma" class="form-input">
         </div>
         <div>
           <label class="form-label" for="rfq-company">Company / Organisation</label>
-          <input type="text" id="rfq-company" name="company" placeholder="e.g. ABC Pvt Ltd" class="form-input">
+          <input type="text" id="rfq-company" autocomplete="organization" name="company" placeholder="e.g. ABC Pvt Ltd" class="form-input">
         </div>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div>
           <label class="form-label" for="rfq-phone">Phone / WhatsApp *</label>
-          <input type="tel" id="rfq-phone" name="phone" required placeholder="+91 8655813866" class="form-input">
+          <input type="tel" id="rfq-phone" autocomplete="tel" name="phone" required placeholder="+91 and your number" class="form-input">
         </div>
         <div>
           <label class="form-label" for="rfq-email">Email Address *</label>
-          <input type="email" id="rfq-email" name="email" required placeholder="your@email.com" class="form-input">
+          <input type="email" id="rfq-email" autocomplete="email" name="email" required placeholder="your@email.com" class="form-input">
         </div>
       </div>
       <div>
@@ -691,12 +717,12 @@ a[href="contact.html"].bg-white\/10:active {
       </div>
       <div class="pt-2 flex flex-col sm:flex-row items-center gap-4">
         <button type="submit" class="btn-submit-enquiry w-full sm:w-auto"><span>Submit Enquiry</span></button>
-        <p class="text-xs text-greySlate">Direct response within 2-4 business hours.</p>
+        <p class="text-xs text-greySlate">Your enquiry goes to our sales team.</p>
       </div>
     </form>
   </div>
 </div>
 
-<script src="assets/shared-v15.js?v=15.0"></script>
+<script src="assets/shared-v16.js?v=16.0"></script>
 </body>
 </html>

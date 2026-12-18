@@ -1,0 +1,71 @@
+/* Yantratech public pages */
+:root{--primary:#091d30;--secondary:#ffc34c;--ink:#10283e;--line:#ccdce6}
+body header.sticky{background:#fffffff7;border-bottom:1px solid #d5e3ea;box-shadow:0 4px 22px #031b3010}
+body .site-logo{animation:none;max-height:62px}
+body header nav a:hover,body header .nav-active{color:#03677b}
+body footer.bg-primaryDark{background:#071624;color:#b9cad9}
+body .section-label{color:#07687b;letter-spacing:.14em}
+body .section-title{color:#0b243a;letter-spacing:-.035em}
+body .page-hero-overlay{background:linear-gradient(95deg,#051728fa,#0a233bd9 49%,#0b364866)}
+body .page-hero-img{animation:none;opacity:.68}
+body .page-hero-content{width:100%}
+body .page-hero-content h1{letter-spacing:-.04em}
+body .page-hero-content .breadcrumb{color:#8fe7f3}
+#catalogue-content>section:first-child,.yt-hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 82% 28%,#15465b,transparent 56%),linear-gradient(112deg,#061521,#0b2338);color:white}
+.yt-hero:before,.page-hero:after,#catalogue-content>section:first-child:after{content:'';position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#8addec12 1px,transparent 1px),linear-gradient(90deg,#8addec12 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(110deg,#0003,#000)}
+.yt-layout{position:relative;max-width:80rem;margin:auto;padding:clamp(44px,6vw,90px) 24px;display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.yt-kicker,.yt-caption{display:flex;align-items:center;gap:12px;font:700 12px/1.5 Outfit,sans-serif;text-transform:uppercase;letter-spacing:.15em;color:#94e8f6}
+.yt-kicker:before{content:'';width:32px;height:2px;background:#ffc34c}
+.yt-layout h1{font:700 clamp(42px,4.65vw,68px)/1.045 Outfit,sans-serif;letter-spacing:-.044em;margin:20px 0}
+.yt-layout h1 span{color:#ffc34c}
+.yt-layout p{color:#c3d6e7;max-width:52ch;font-size:clamp(16px,1.32vw,18px);line-height:1.65}
+.yt-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+body .yt-actions>*{font-size:16px!important;padding:15px 22px!important}
+body .yt-actions a{border:1px solid #84a8b9!important;background:#092136!important;color:white!important}
+body .yt-actions a:hover{background:#13405a!important}
+.yt-display{position:relative;margin:0;border:1px solid #81e6f754;background:#071c2e;box-shadow:0 26px 58px #00102366;border-radius:18px;overflow:hidden}
+.yt-display img{width:100%;height:auto;display:block}
+.yt-caption{padding:16px 20px;font-size:11px;justify-content:space-between;color:#d5eff7}
+.yt-caption svg{width:76px;stroke:#63e3e7;fill:none;stroke-width:2;stroke-dasharray:160;animation:trace 2s ease-out}
+@keyframes trace{from{stroke-dashoffset:160}to{stroke-dashoffset:0}}
+@keyframes enterPanel{from{opacity:.5;transform:translateY(12px)}to{opacity:1;transform:none}}
+.yt-display,.page-hero-content{animation:enterPanel .55s ease-out}
+body .yt-hero+section{padding:24px 0;background:#f4f9fc}
+body .yt-hero+section .grid>div{gap:8px;padding:6px}
+body .trust-icon-pill,body .trust-icon-pill:hover{margin:0;background:#e1f1f4;border:1px solid #bddde5;border-radius:14px;box-shadow:none;width:54px;height:54px;transform:none}
+body .trust-icon-pill svg,body .trust-icon-pill:hover svg{width:28px;height:28px;stroke:#07677d;stroke-width:1.7;transform:none}
+body .glass-panel-light,body .brand-detail-box{background:white;box-shadow:0 8px 24px #0524400b;border:1px solid #d9e6ef;border-radius:16px}
+body .glass-panel-light:hover,body .brand-detail-box:hover{box-shadow:0 14px 36px #04203b18;border-color:#5eaeba}
+body :is(.btn-primary-gold,.btn-submit-enquiry,.btn-enquire-now,.btn-outline-gold,.btn-quotation){border-radius:10px!important;box-shadow:none!important;white-space:normal!important;letter-spacing:0!important}
+body :is(.btn-primary-gold,.btn-submit-enquiry,.btn-enquire-now,.btn-quotation){color:#081c2c!important;background:#ffc34c!important;border:1px solid #efad2b!important}
+body :is(.btn-primary-gold,.btn-submit-enquiry,.btn-enquire-now,.btn-quotation):hover{background:#ffd479!important}
+body #rfq-modal{align-items:flex-start;background:#031726bf;z-index:100}
+#rfq-modal.hidden{display:none!important}
+body #rfq-modal .modal-dialog-box{margin:auto;border-radius:20px;border:0;border-top:5px solid #12a0ae;padding:clamp(20px,3vw,34px);box-shadow:0 32px 95px #00142955}
+#rfq-modal button[aria-label]{position:absolute!important;right:12px;top:12px;color:#17415d;background:#edf5f9}
+#rfq-modal h2{padding-right:34px}
+body form :is(input:not([type=hidden]),textarea,select){background:#f5f9fc;border:1px solid #afc5d6;border-radius:9px;padding:12px 14px;font:400 16px/1.45 Roboto,sans-serif;color:#132e45;width:100%;transition:box-shadow .2s,border-color .2s}
+body form :is(input,textarea)::placeholder{color:#526c81}
+body form :is(input,textarea,select):focus{outline:none;transform:none;border-color:#007183;background:white;box-shadow:0 0 0 3px #0ba9ba30}
+body form .form-label{display:block;font:600 15px/1.4 Outfit,sans-serif;color:#15324a;margin-bottom:6px;text-transform:none;letter-spacing:0}
+body form :focus-within>.form-label{color:#036679}
+body form textarea{resize:vertical}
+.yt-note{font:400 14px/1.5 Roboto,sans-serif;color:#39566d;background:#edf7fa;border-left:3px solid #16899e;padding:10px 14px;border-radius:5px}
+.yt-note a{text-decoration:underline}
+.yt-faq{max-width:920px;margin:auto;padding:64px 22px}
+.yt-faq h2{font:700 clamp(28px,4vw,40px)/1.1 Outfit,sans-serif;margin-bottom:26px}
+.yt-faq details{border-top:1px solid #c9dbe7}
+.yt-faq summary{cursor:pointer;padding:19px 0;font:600 18px/1.35 Outfit,sans-serif}
+.yt-faq p{padding:0 0 22px;color:#385468;line-height:1.7}
+body :focus-visible{outline:3px solid #13869d;outline-offset:3px}
+body .reveal-item{opacity:1;transform:none;will-change:auto}
+body .reveal-item.revealed{animation:enterPanel .42s ease-out}
+@media(min-width:1024px){body header button[onclick="toggleMobileMenu()"]{display:none!important}}
+@media(max-width:900px){.yt-layout{grid-template-columns:1fr;gap:34px;max-width:660px}.yt-layout h1{font-size:clamp(36px,8vw,54px)}}
+@media(max-width:540px){.yt-layout{padding:36px 18px}.yt-actions{gap:9px}.yt-actions>*{flex:auto}body .yt-actions>*{padding:13px 12px!important;font-size:14px!important}.yt-caption{letter-spacing:.08em;padding:12px}.yt-caption svg{width:52px}body .site-logo{max-height:48px}body header .btn-primary-gold{font-size:13px!important;padding:9px!important}body .yt-hero+section .grid{gap:14px}}
+@media(prefers-reduced-motion:reduce){html,body *,body *:before,body *:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+article[id^="category-"]{scroll-margin-top:120px}
+body .yt-hero+section strong{margin:0}
+body .yt-hero+section strong+span{margin-top:0}
+body.modal-open{overflow:hidden}

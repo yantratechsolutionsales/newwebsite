@@ -4,6 +4,11 @@ Disallow: /admin
 Disallow: /admin.html
 Disallow: /api/
 
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
 # AI Search & Generative Engine Crawlers (ChatGPT Search, Perplexity, Claude, Google Gemini)
 User-agent: GPTBot
 Allow: /
